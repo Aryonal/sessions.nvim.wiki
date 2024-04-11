@@ -1,6 +1,3 @@
-
-# Snippets
-
 Useful snippets around vim sessions.
 
 ## Undo `<C-w>o`
